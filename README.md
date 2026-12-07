@@ -4,7 +4,7 @@ This is the profile you are looking for...
 
 #### My Name is :man_technologist: **GAUTAM**
 
-#### I am a gold medalist in CS from MRSPTU, Punjab, India.
+#### I come from India - the land of culture.
 
 <hr>
 
